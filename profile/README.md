@@ -1,4 +1,4 @@
-# EigenKleid
+# Eigenkleid
 
 Software for the MATLAB-style math language, built on [Eigen](https://eigen.tuxfamily.org/).
 
